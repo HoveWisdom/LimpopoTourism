@@ -1,0 +1,6 @@
+@LimpopoTourism.API_HostAddress = http://localhost:5271
+
+GET {{LimpopoTourism.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
